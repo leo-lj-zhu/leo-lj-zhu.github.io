@@ -42,6 +42,12 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   line-height: 1.1;
 }
 
+.affiliation {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .intro p {
   max-width: 68ch;
   margin-top: 1rem;
